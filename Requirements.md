@@ -1,6 +1,6 @@
 Level 1 Requirements
 
-|-----|floraSat-1 shall:|
+||floraSat-1 shall:|
 |-----|-----|
 |1.| comply with cubesat safety standards and guidelines.|
 |2.| be compatible with typical cubesat size, weight, power, and data constraints.|
