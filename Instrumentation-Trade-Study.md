@@ -5,15 +5,15 @@ As with most design problems, iteration will likely be required to ensure compat
 # Barometric Pressure
 Critical in confirming the environmental chamber seal remains viable.
 
-#Temperature
+# Temperature
 Provides feedback to the thermal control system, verifies habitability.
 
-#Oxygen Gas Content
+# Oxygen Gas Content
 Indicates photosynthetic activity.
 
-#CO2 Gas Content
+# CO2 Gas Content
 Indicates cellular respiration activity (i.e. seedling gemination)
 
-#Visual Camera
+# Visual Camera
 Allows inspection of organism growth!
 Special attention to the produced data product is required, to ensure the downlink 'data budget' balances.
