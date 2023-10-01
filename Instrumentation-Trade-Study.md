@@ -1,0 +1,2 @@
+To fulfil [Requirement 4.0](https://github.com/malachiRivkin/floraSat/wiki/Requirements), various sensors are needed. These sensors observe the environment inside each plant chamber, allowing respiration, photosynthesis, and support system health to be monitored. Various sensor types are identified to suite each measurement requirement, and a trade study was conducted to inform/optimize specific sensor selection.
+
