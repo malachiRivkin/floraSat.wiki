@@ -19,7 +19,7 @@ Level 1 Requirements
 3.4 At initiation of experiment, provide necessary water/nutrients for germination.
 3.5 Provide necessary matrix for rootgrowth.
 3.6 Provide sufficient volume for organism growth over experiment duration.
-
+3.7 Provide adequate lighting conditions during experiment duration.
 
 4.1 Report chamber pressure - this is a strong indicator of the environmental viability and structural health of the environmental chamber.
 4.2 Report chamber temperature - 
