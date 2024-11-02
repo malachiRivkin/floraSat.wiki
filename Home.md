@@ -6,4 +6,5 @@ The intent of floraSat is to develop a modular experiment platform for U-Class s
 
 A rough system-level diagram:
 ![Block Diagram!](https://github.com/malachiRivkin/floraSat/blob/main/plantsat_systemblock.drawio.png)
+last edit: 02 Nov 2024
 
