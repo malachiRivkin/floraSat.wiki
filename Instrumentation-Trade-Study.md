@@ -25,7 +25,7 @@ Indicates photosynthetic activity.
 Indicates cellular respiration activity (i.e. seedling gemination)
 - CozIR®-A 2,000 ppm CO2 Sensor
 
-# Visual Camera
+# Voltage regulator
 Allows inspection of organism growth!
 Special attention to the produced data product is required, to ensure the downlink 'data budget' balances.
 
