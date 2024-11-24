@@ -28,3 +28,8 @@ Indicates cellular respiration activity (i.e. seedling gemination)
 # Visual Camera
 Allows inspection of organism growth!
 Special attention to the produced data product is required, to ensure the downlink 'data budget' balances.
+
+# Visual Camera
+Allows inspection of organism growth!
+Special attention to the produced data product is required, to ensure the downlink 'data budget' balances.
+DRV22fxxx Series - Pololu Electronics makes a fabulous dev board:  [link](https://www.pololu.com/product/2857) (radiation tolerance unknown)
