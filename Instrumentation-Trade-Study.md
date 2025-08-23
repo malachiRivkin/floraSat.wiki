@@ -14,22 +14,27 @@ Critical in confirming the environmental chamber seal remains viable.
 ## Temperature
 Provides feedback to the thermal control system, verifies habitability.
 - K type TC
--RTD
+- RTD
 - thermistor
 
-## Oxygen Gas Content
+# Oxygen Gas Content
 Indicates photosynthetic activity.
 - SGX-4OX
 
 # CO2 Gas Content
 Indicates cellular respiration activity (i.e. seedling gemination)
 - CozIR®-A 2,000 ppm CO2 Sensor
+- Infineon XENSIV™ PASCO2V01 3,000ppm CO2 Sensor
 
 # Voltage regulator
-Allows inspection of organism growth!
-Special attention to the produced data product is required, to ensure the downlink 'data budget' balances.
+Accepts a variety of input voltages from the host spacecraft, stepping down to a value compatible with the experiment avionics.
+
+- DRV22fxxx Series - Pololu Electronics makes a fabulous dev board:  [link](https://www.pololu.com/product/2857) (radiation tolerance unknown)
 
 # Visual Camera
 Allows inspection of organism growth!
 Special attention to the produced data product is required, to ensure the downlink 'data budget' balances.
-DRV22fxxx Series - Pololu Electronics makes a fabulous dev board:  [link](https://www.pololu.com/product/2857) (radiation tolerance unknown)
+- IDS miniature cameras
+- 
+
+last edit: 22 Aug 2025
